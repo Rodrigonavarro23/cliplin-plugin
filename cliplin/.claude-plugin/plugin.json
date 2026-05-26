@@ -1,0 +1,27 @@
+{
+  "name": "cliplin",
+  "description": "Cliplin framework plugin — spec-first AI development rules, context loading protocol via MCP, and ACD delivery skills.",
+  "author": {
+    "name": "Cliplin"
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash ${CLAUDE_PLUGIN_ROOT}/hooks/register-mcp.sh",
+            "timeout": 10,
+            "statusMessage": "Registering Cliplin MCP..."
+          },
+          {
+            "type": "command",
+            "command": "bash ${CLAUDE_PLUGIN_ROOT}/hooks/session-start.sh",
+            "timeout": 5,
+            "statusMessage": "Loading Cliplin framework..."
+          }
+        ]
+      }
+    ]
+  }
+}

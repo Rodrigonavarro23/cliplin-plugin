@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "cliplin",
+  "description": "Cliplin framework plugin — spec-first AI development rules, context loading protocol, and ACD delivery skills.",
+  "owner": {
+    "name": "Cliplin"
+  },
+  "plugins": [
+    {
+      "name": "cliplin",
+      "description": "Spec-first AI development framework with MCP context loading, feature-first flow, and ACD delivery skills.",
+      "source": "./cliplin",
+      "category": "productivity"
+    }
+  ]
+}
